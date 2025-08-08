@@ -1,2 +1,2 @@
 # AhmmadAlSamman
-this folder willl contain the personal website ahmad alsamman 
+This folder will contain the personal website of Ahmad Al-Samman
